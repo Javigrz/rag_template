@@ -1,0 +1,11 @@
+# Makefile: tareas comunes
+.PHONY: setup lint test ingest run bench
+
+setup:
+	pip install -r requirements.txt
+
+lint:
+	ruff .
+	typing
+	tests:
+	pytest -q

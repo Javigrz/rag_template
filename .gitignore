@@ -1,0 +1,95 @@
+# ─────────────────────────────
+# OS cruft
+# ─────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─────────────────────────────
+# Python
+# ─────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual envs / tooling
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.python-version
+__pypackages__/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─────────────────────────────
+# Tests / coverage
+# ─────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers / linters cache
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# ─────────────────────────────
+# IDE/editor
+# ─────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ─────────────────────────────
+# Env / secrets
+# ─────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─────────────────────────────
+# Docker
+# ─────────────────────────────
+docker/*.pid
+*.pid
+
+# ─────────────────────────────
+# RAG storage (runtime artifacts)
+# keep placeholder files like .gitkeep
+# ─────────────────────────────
+src/rag_service/storage/indices/**
+!src/rag_service/storage/indices/.gitkeep
+src/rag_service/storage/tmp/**
+!src/rag_service/storage/tmp/.gitkeep
+src/rag_service/cache/**
+!src/rag_service/cache/.gitkeep
+
+# ─────────────────────────────
+# Ingestion staging
+# Keep seeds under data/seeds; ignore downloads/tmp
+# ─────────────────────────────
+src/rag_service/data/downloads/**
+src/rag_service/data/tmp/**

@@ -1,0 +1,5 @@
+"""Project-wide constants."""
+CHUNK_SIZE = 1000
+CHUNK_OVERLAP = 200
+DEFAULT_K = 5
+API_TIMEOUT_SECONDS = 5
